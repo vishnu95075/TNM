@@ -8,11 +8,8 @@ spring:
       server:
         native:
           search-locations: classpath:/config
-  rabbitmq:
-    host: "localhost"
-    port: 5672
-    username: "guest"
-    password: "guest"
+  kafka:
+    bootstrap-server: localhost:9092
 
 
 management:
@@ -21,6 +18,8 @@ management:
       exposure:
         include: "*"
 
+encrypt:
+  key: "i87!bvb72ycQ@svc$6msdhb2"
 
 server:
   port: 8071
