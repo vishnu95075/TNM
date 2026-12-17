@@ -6,7 +6,7 @@ spring:
     name: auth
   profiles:
     active:
-      -- "dev"
+      "dev"
   datasource:
     url: jdbc:postgresql://${DATABASE_HOST:localhost}:${DATABASE_PORT:5432}/${DATABASE_NAME:test}
     username: postgres
